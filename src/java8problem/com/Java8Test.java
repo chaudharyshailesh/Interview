@@ -1,0 +1,29 @@
+package java8problem.com;
+
+import java.util.Arrays;
+import java.util.List;
+
+public class Java8Test {
+
+	public static void main(String[] args) {
+		
+			System.out.println("Stream without terminal operation");
+
+			Arrays.stream(new int[] { 1, 2, 3 }).map(i -> {
+			System.out.println("doubling " + i);
+			return i * 2;
+			});
+
+
+			System.out.println("Stream with terminal operation");
+			int sum=Arrays.stream(new int[] { 1, 2, 3 }).map(i -> {
+			System.out.println("doubling with terminal " + i);
+			return i * 2;
+			}).sum();
+			System.out.println("sum : "+sum);
+			
+			
+
+	}
+
+}
